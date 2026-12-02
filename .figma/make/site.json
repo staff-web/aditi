@@ -1,0 +1,10 @@
+{
+  "description": "Delivers a comprehensive technology website featuring in-depth content and resources tailored for tech enthusiasts and professionals seeking detailed insights.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
